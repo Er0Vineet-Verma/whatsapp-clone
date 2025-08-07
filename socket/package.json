@@ -1,0 +1,27 @@
+{
+  "name": "whatsapp-clone-socket",
+  "version": "1.0.0",
+  "description": "WhatsApp Clone Socket.IO Server for real-time messaging",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["socket.io", "realtime", "chat", "websocket"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "socket.io": "^4.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  }
+}
